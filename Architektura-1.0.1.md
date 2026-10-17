@@ -7,7 +7,7 @@
 ## Komponenty i wdrożenie
 
 ```mermaid
-flowchart LR
+flowchart TB
   U[Użytkownik] --> UI
   subgraph B[Przeglądarka]
     UI[HTML CSS JavaScript]

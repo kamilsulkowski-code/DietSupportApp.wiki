@@ -114,7 +114,7 @@ jeśli nie chcesz ryzykować nadpisania nowszych ustawień.
 Przycisk „Wyloguj” kończy sesję bieżącej przeglądarki, nie usuwa konta, historii
 w bazie ani wszystkich lokalnych danych. Na współdzielonym urządzeniu nie
 traktuj wylogowania jako wyczyszczenia danych witryny i wszystkich widoków.
-Usunięcie danych witryny z przeglądarki usunie lokalne niezsychronizowane zmiany.
+Usunięcie danych witryny z przeglądarki usunie lokalne niezsynchronizowane zmiany.
 
 ## Rozwiązywanie problemów
 

@@ -131,14 +131,14 @@ Prefiks Data API: `https://ulaluorcrvwnnylqbngg.supabase.co/rest/v1`.
 Ustawienia zapisuje się przez SDK, np.:
 
 ```javascript
-// user = użytkownik aktualnej sesji; settings po walidacji formularza.
+// user = użytkownik sesji; settings po walidacji; checks = bieżące zaznaczenia.
 const { error } = await db.from('profiles').upsert({
-  id: user.id, settings, shopping_state: {}, updated_at: new Date().toISOString()
+  id: user.id, settings, shopping_state: checks, updated_at: new Date().toISOString()
 });
 ```
 
-Uwaga: `shopping_state:{}` w przykładzie czyści zaznaczenia — w aplikacji przy
-zwykłym zapisie przekazuje się bieżącą mapę, a nie bezwarunkowo pustą.
+Przy zwykłym zapisie przekazuj bieżącą mapę. Zastąpienie jej `{}` wyczyściłoby
+zaznaczenia zakupów zamiast je zachować.
 Zapis/odczyt innych profili oraz zapisy planów z klienta nie mają polityk RLS.
 Nie ma klientowego usuwania konta, planu ani profilu w UI.
 
